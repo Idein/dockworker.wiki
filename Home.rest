@@ -1,1 +1,35 @@
 Welcome to the dockworker wiki!
+
+Docker client crates comparison
+================================================================
+
+`dockworker`_:
+    This project. Newbie. Forked from `boondock`_ .
+      - API 1.26 <= support
+      - BSD socket support
+      - Unix domain socket support
+      - SSL support
+      - Windows (partial) support
+      - Unstable
+
+
+`boondock`_:
+    Original project of this project.
+      - BSD socket support
+      - Unix domain socket support
+      - SSL support
+      - Windows (partial) support
+      - Luck of image/container creation.
+      - Any PRs is not merged (2018/09/05)
+
+
+`docker-rust`_:
+    Linked from the official docker engine document.
+      - Old (project have not been updated from 2014)
+      - Luck of image/container creation.
+
+
+.. _dockworker: https://github.com/eldesh/dockworker
+.. _boondock: https://github.com/faradayio/boondock
+.. _docker-rust: https://github.com/abh1nav/docker-rust
+
