@@ -22,3 +22,4 @@ Any contributions are welcome.
 3. Add a description of your code change
 4. Wait for a response (or ping @eldesh)
 5. Fix your PR (If you requested changing)
+6. Resolve conflicts if exists
