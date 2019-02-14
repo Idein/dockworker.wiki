@@ -1,0 +1,35 @@
+(for Owner)
+
+## Release Sequence
+
+1. Read [official document](https://doc.rust-lang.org/cargo/reference/publishing.html)
+1. Put your API token to `~/.cargo/credentials`
+1. Make a release branch
+1. Bump up version
+    1. Update `Cargo.toml > version`
+    1. `cargo build` (updating `Cargo.lock`)
+1. Check test passing
+    ```
+    $ cargo build
+    $ cargo doc
+    $ sudo `which cargo` test
+    ```
+1. Make a pull request
+1. Merge the pull request
+1. Add a new tag (`vX.Y.Z`)
+1. Clone to the new working directory
+    ```
+    $ git clone file:///home/eldesh/dockworker
+    $ cd /.../newworker
+    $ git checkout vX.Y.Z
+    ```
+1. Packaging (at new working dir)
+    ```
+    newworker$ cargo package
+    ```
+1. Publish (at new working dir)
+    ```
+    newworker$ cargo publish
+    ```
+1. :tada:
+
