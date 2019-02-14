@@ -4,17 +4,18 @@ Docker client crates comparison
 ================================================================
 
 `dockworker`_:
-    This project. Newbie. Forked from `boondock`_ .
+    This project. Newbie. Forked from `boondock`_.
       - API 1.26 <= support
       - BSD socket support
       - Unix domain socket support
       - SSL support
       - Windows (partial) support
       - Unstable
+      - `Supported API <https://github.com/eldesh/dockworker#api>`_
 
 
 `boondock`_:
-    Original project of this project.
+    The original project of this project.
       - BSD socket support
       - Unix domain socket support
       - SSL support
@@ -29,7 +30,7 @@ Docker client crates comparison
       - Luck of image/container creation.
 
 
-.. _dockworker: https://github.com/eldesh/dockworker
+.. _dockworker: https://crates.io/crates/dockworker
 .. _boondock: https://github.com/faradayio/boondock
 .. _docker-rust: https://github.com/abh1nav/docker-rust
 
