@@ -17,9 +17,19 @@ Any contributions are welcome.
 2. It's confirmed that passes a test
     + Unit tests
     + Long tests
-    + Build on windows
+    + Build on Linux
+    + Build on Windows
     + Lint check with `cargo-fmt`
 3. Add a description of your code change
 4. Wait for a response (or ping @eldesh)
 5. Fix your PR (If you requested changing)
 6. Resolve conflicts if exists
+
+## Notice
+
+- If you add an API wrapper. Please update the [supported API list](https://github.com/eldesh/dockworker/blob/master/README.md#api).
+    ```
+    - [ ] /blah-blah-blah
+    + [x] /blah-blah-blah
+    ```
+
