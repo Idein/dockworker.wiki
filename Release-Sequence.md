@@ -1,4 +1,4 @@
-(for Owner)
+(for project owner)
 
 ## Release Sequence
 
