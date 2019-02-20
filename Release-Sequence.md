@@ -27,6 +27,10 @@
     ```
     newworker$ cargo package
     ```
+1. Calm down
+    ```
+    newworker$ cargo publish --dry-run
+    ```
 1. Publish (at new working dir)
     ```
     newworker$ cargo publish
