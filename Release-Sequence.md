@@ -14,6 +14,10 @@
     $ cargo doc
     $ sudo `which cargo` test
     ```
+1. Push the branch
+    ```
+    $ git push release/x.y.z
+    ```
 1. Make a pull request
 1. Merge the pull request
 1. Add a new tag (`vX.Y.Z`)
