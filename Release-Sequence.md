@@ -23,8 +23,8 @@
 1. Add a new tag (`vX.Y.Z`)
 1. Clone to the new working directory
     ```
-    $ git clone file:///home/eldesh/dockworker
-    $ cd /.../newworker
+    $ git clone file:///home/eldesh/dockworker newworker
+    $ cd newworker
     $ git checkout vX.Y.Z
     ```
 1. Packaging (at new working dir)
