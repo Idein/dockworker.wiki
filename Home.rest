@@ -5,7 +5,7 @@ Docker client crates comparison
 
 `dockworker`_:
     This project. Newbie. Forked from `boondock`_.
-      - API 1.31.1 <= support
+      - API 1.26 <= support
       - BSD socket support
       - Unix domain socket support
       - SSL support
