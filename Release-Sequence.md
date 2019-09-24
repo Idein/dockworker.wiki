@@ -12,7 +12,10 @@
     ```
     $ cargo build
     $ cargo doc
-    $ sudo `which cargo` test
+    $ cargo test
+    # expensive test
+    $ docker-compose build
+    $ cargo test -- --ignored
     ```
 1. Check packaging passing
     ```
