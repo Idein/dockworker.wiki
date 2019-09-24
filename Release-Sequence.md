@@ -14,6 +14,10 @@
     $ cargo doc
     $ sudo `which cargo` test
     ```
+1. Check packaging passing
+    ```
+    $ cargo package
+    ```
 1. Push the branch
     ```
     $ git push release/x.y.z
