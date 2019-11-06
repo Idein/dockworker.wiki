@@ -27,7 +27,7 @@ Docker client crates comparison
 `docker-rust`_:
     Linked from the official docker engine document.
       - Old (project have not been updated from 2014)
-      - Luck of image/container creation.
+      - Lack of image/container creation.
 
 
 .. _dockworker: https://crates.io/crates/dockworker
