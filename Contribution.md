@@ -13,17 +13,32 @@ Any contributions are welcome.
 
 ## Merge sequence
 
+1. Branch for the feature
+    ```sh
+    $ git checkout -b feature/blah-blah-blah
+    ```
+1. Add a new feature
+    ```sh
+    $ $EDITOR src/docker.rs ...
+    ```
+1. Add unit test(s) for the feature
+1. Rebase on the master branch
+   (this repository policy requires **fast-forward merge**)
+    ```sh
+    $ git remote add eldesh git@github.com:eldesh/docworker
+    $ git rebase eldesh/master
+    ```
 1. Make your PR
-2. It's confirmed that passes a test
+1. It's confirmed that passes a test
     + Unit tests
     + Long tests
     + Build on Linux
     + Build on Windows
     + Lint check with `cargo-fmt`
-3. Add a description of your code change
-4. Wait for a response (or ping @eldesh)
-5. Fix your PR (If you requested changing)
-6. Resolve conflicts if exists
+1. Add a description of your code change
+1. Wait for a response (or ping @eldesh)
+1. Fix your PR (If you requested changing)
+1. Resolve conflicts if exists
 
 ## If you add an API wrapper
 
