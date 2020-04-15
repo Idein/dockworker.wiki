@@ -25,11 +25,13 @@ Any contributions are welcome.
 5. Fix your PR (If you requested changing)
 6. Resolve conflicts if exists
 
-## Notice
+## If you add an API wrapper
 
-- If you add an API wrapper. Please update the [supported API list](https://github.com/eldesh/dockworker/blob/master/README.md#api).
+1. Update the [supported API list](https://github.com/eldesh/dockworker/blob/master/README.md#api).
+
     ```
     - [ ] /blah-blah-blah
     + [x] /blah-blah-blah
     ```
 
+1. Add unit test(s) for that feature
