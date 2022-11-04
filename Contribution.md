@@ -35,10 +35,11 @@ Any contributions are welcome.
     + Build on Linux
     + Build on Windows
     + Lint check with `cargo-fmt`
-1. Add a description of your code change
-1. Wait for a response (or ping @eldesh)
-1. Fix your PR (If you requested changing)
 1. Resolve conflicts if exists
+1. Add a description of your code change
+1. Review request to @eldesh or @hioki
+1. Wait for a response (or ping)
+1. Fix your PR (If you requested changing) and re-request review
 
 ## If you add an API wrapper
 
