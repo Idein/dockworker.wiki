@@ -1,4 +1,5 @@
-(for project owner)
+(for a project owner \in https://crates.io/teams/github:idein:engineers)
+
 
 ## Release Sequence
 
