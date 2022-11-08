@@ -29,6 +29,10 @@
 1. Make a pull request
 1. Merge the pull request
 1. Add a new tag (`vX.Y.Z`)
+    ```
+    $ git tag -a vX.Y.Z
+    $ git push origin vX.Y.Z
+    ```
 1. Clone to the new working directory
     ```
     $ git clone file:///home/eldesh/dockworker newworker
