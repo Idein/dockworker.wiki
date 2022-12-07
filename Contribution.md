@@ -25,11 +25,11 @@ Any contributions are welcome.
 1. Rebase on the master branch
    (this repository policy requires **fast-forward merge**)
     ```sh
-    $ git remote add eldesh git@github.com:eldesh/docworker
-    $ git rebase eldesh/master
+    $ git remote add origin git@github.com:idein/docworker
+    $ git rebase idein/master
     ```
 1. Make your PR
-1. It's confirmed that passes a test
+1. It's confirmed that passes CI tests
     + Unit tests
     + Long tests
     + Build on Linux
@@ -37,13 +37,13 @@ Any contributions are welcome.
     + Lint check with `cargo-fmt`
 1. Resolve conflicts if exists
 1. Add a description of your code change
-1. Review request to @eldesh or @hioki
+1. Review request to @Idein/agent-team
 1. Wait for a response (or ping)
 1. Fix your PR (If you requested changing) and re-request review
 
 ## If you add an API wrapper
 
-1. Update the [supported API list](https://github.com/eldesh/dockworker/blob/master/README.md#api).
+1. Update the [supported API list](https://github.com/Idein/dockworker#api).
 
     ```
     - [ ] /blah-blah-blah
