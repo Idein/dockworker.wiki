@@ -29,7 +29,7 @@
     ```
 1. Push the branch
     ```
-    $ git push release/x.y.z
+    $ git push origin release/x.y.z
     ```
 1. Make a pull request
 1. Merge the pull request
