@@ -10,6 +10,10 @@
 1. Bump up version
     1. Update `Cargo.toml > version`
     1. `cargo build` (updating `Cargo.lock`)
+1. Commit
+    1. `git add Cargo.toml`
+    1. `git add Cargo.lock`
+    1. `git commit -m "bump up x.y.z"`
 1. Check test passing
     ```
     $ cargo build
