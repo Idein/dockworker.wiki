@@ -31,13 +31,23 @@
     ```
     $ git push origin release/x.y.z
     ```
-1. Make a pull request
+1. Make a pull request with following format:
+    ```
+    Bump up the version to `x.y.z`.
+    
+    # <PR category>
+    - <1 line descriprion> #<PR>
+    - <1 line description> #<PR>
+    ..
+    ```
+    where the `<PR category>` := Improvements | Bugfixes | New Features | etc...
 1. Merge the pull request
 1. Add a new tag (`vX.Y.Z`)
     ```
     $ git tag -a vX.Y.Z
     $ git push origin vX.Y.Z
     ```
+    The annotation should be the same as the body of the PR.
 1. Clone to the new working directory
     ```
     $ git clone file:///home/eldesh/dockworker newworker
