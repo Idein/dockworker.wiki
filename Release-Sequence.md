@@ -23,6 +23,7 @@
     $ docker-compose build
     $ cargo test -- --ignored
     ```
+    If the "ignored" tests fail with `too many open files`, try 'ulimit -n 65535'.
 1. Check packaging passing
     ```
     $ cargo package
